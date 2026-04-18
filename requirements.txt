@@ -1,0 +1,7 @@
+
+google-genai
+sounddevice
+scipy
+SpeechRecognition
+pyttsx3
+
